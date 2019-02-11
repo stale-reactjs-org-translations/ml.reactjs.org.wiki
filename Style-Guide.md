@@ -2,8 +2,6 @@
 
 This repo describes rules that should be applied to **all** languages.
 
-NOTE TO MAINTAINERS: You may want to translate this guide so that it can be more accessible to your translators.
-
 ## Heading IDs
 
 All headings have explicit IDs like this:
